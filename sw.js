@@ -1,9 +1,12 @@
-const CACHE_NAME = 'anoxle-startpage-v2026.10.11.172807';
-const FONT_CACHE = 'anoxle-fonts-v1';
-const SHELL_ASSETS = ["./","./index.html","./assets/app.js","./assets/app.css","./assets/fonts/google-fonts.css","./assets/fonts/font-awesome.css","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD2OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD_OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD4OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD0OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD1OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2","./assets/fonts/8vIH7w4qzmVxm2NL9Hz_.woff2","./assets/fonts/8vIH7w4qzmVxm25L9Hz_.woff2","./assets/fonts/8vIH7w4qzmVxm2BL9A.woff2","./assets/fonts/fa-brands-400.woff2","./assets/fonts/fa-brands-400.ttf","./assets/fonts/fa-regular-400.woff2","./assets/fonts/fa-regular-400.ttf","./assets/fonts/fa-solid-900.woff2","./assets/fonts/fa-solid-900.ttf","./assets/fonts/fa-v4compatibility.woff2","./assets/fonts/fa-v4compatibility.ttf","./icon.png","./assets/icon.png","./manifest.json","./assets/manifest.json","./default.json","./default-mobile.json"];
-const REQUIRED = ['./index.html', './assets/app.js', './default.json'];
-const BYPASS = ['version.txt', 'sw.js'];
+const CACHE_NAME = 'anoxle-startpage-v2026.12.08.005026';
 
+const FONT_CACHE = 'anoxle-fonts-v1';
+
+const SHELL_ASSETS = ["./","./index.html","./assets/app.js","./assets/app.css","./assets/fonts/google-fonts.css","./assets/fonts/font-awesome.css","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2","./assets/fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD2OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD_OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD4OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD0OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD1OwG_TA.woff2","./assets/fonts/tDbV2o-flEEny0FZhsfKu5WU4xD7OwE.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.0.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.1.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.3.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.4.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.5.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.6.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.7.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.8.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.9.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.10.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.11.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.12.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.13.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.14.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.15.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.16.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.17.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.18.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.19.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.20.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.21.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.22.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.23.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.24.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.25.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.26.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.27.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.28.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.29.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.30.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.31.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.32.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.33.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.34.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.35.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.36.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.37.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.38.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.39.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.40.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.41.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.42.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.43.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.44.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.45.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.46.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.47.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.48.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.49.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.50.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.51.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.53.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.54.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.56.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.57.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.58.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.59.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.60.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.61.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.62.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.63.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.64.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.65.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.66.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.67.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.68.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.69.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.70.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.71.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.72.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.73.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.74.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.75.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.76.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.77.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.78.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.79.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.80.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.81.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.82.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.83.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.84.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.85.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.86.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.87.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.88.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.89.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.90.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.91.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.92.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.93.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.94.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.95.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.96.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.97.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.98.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.99.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.100.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.101.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.102.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.103.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.104.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.105.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.106.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.107.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.108.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.109.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.110.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.111.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.112.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.113.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.114.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.115.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.116.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.117.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.118.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9kw1Z2s4ddJCAn_GDDcp0DnAB95uJULZzg.119.woff2","./assets/fonts/QdVPSTA9Jh-gg-5XZP2UmU4O9nw3BXo.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb54C-s0.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPb94C-s0.woff2","./assets/fonts/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2","./assets/fonts/8vIH7w4qzmVxm2NL9Hz_.woff2","./assets/fonts/8vIH7w4qzmVxm25L9Hz_.woff2","./assets/fonts/8vIH7w4qzmVxm2BL9A.woff2","./assets/fonts/fa-brands-400.woff2","./assets/fonts/fa-brands-400.ttf","./assets/fonts/fa-regular-400.woff2","./assets/fonts/fa-regular-400.ttf","./assets/fonts/fa-solid-900.woff2","./assets/fonts/fa-solid-900.ttf","./assets/fonts/fa-v4compatibility.woff2","./assets/fonts/fa-v4compatibility.ttf","./icon.png","./assets/icon.png","./manifest.json","./assets/manifest.json","./default.json","./default-mobile.json","./BingSiteAuth.xml","./google76c1d109643b04f9.html"];
+
+const REQUIRED = ['./index.html', './assets/app.js', './assets/app.css', './default.json'];
+
+const BYPASS = ['version.txt', 'sw.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE_NAME).then(cache => Promise.all(SHELL_ASSETS.map(path =>
     fetch(new Request(path, { cache: 'reload' })).then(res => {
@@ -14,11 +17,9 @@ self.addEventListener('install', e => {
     })
   ))));
 });
-
 self.addEventListener('message', e => {
   if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
-
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
@@ -33,14 +34,12 @@ function store(e, cacheName, req, res) {
     e.waitUntil(caches.open(cacheName).then(c => c.put(req, clone)));
   }
 }
-
 self.addEventListener('fetch', e => {
   const req = e.request;
   const url = new URL(req.url);
   if (req.method !== 'GET') return;
   if (url.origin === self.location.origin && BYPASS.some(n => url.pathname.endsWith('/' + n))) return;
   if (url.searchParams.has('reset')) return;
-
   const isFontFile = url.pathname.includes('/assets/fonts/') && !url.pathname.endsWith('.css');
   if (isFontFile || req.destination === 'font') {
     e.respondWith(caches.match(req).then(cached => cached || fetch(req).then(res => {
@@ -49,19 +48,17 @@ self.addEventListener('fetch', e => {
     })));
     return;
   }
-
-  if (req.mode === 'navigate') {
-    e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
-      store(e, CACHE_NAME, req, res);
-      return res;
-    }).catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match('./index.html'))));
-    return;
-  }
-
-  if (url.origin === self.location.origin) {
-    e.respondWith(fetch(req, { cache: 'no-cache' }).then(res => {
-      store(e, CACHE_NAME, req, res);
-      return res;
-    }).catch(() => caches.match(req)));
-  }
+  if (url.origin !== self.location.origin) return;
+  e.respondWith(
+    caches.match(req, { cacheName: CACHE_NAME, ignoreSearch: true }).then(hit => {
+      if (hit) return hit;
+      return fetch(req).then(res => {
+        store(e, CACHE_NAME, req, res);
+        return res;
+      }).catch(() => {
+        if (req.mode === 'navigate') return caches.match('./index.html', { cacheName: CACHE_NAME });
+        return Response.error();
+      });
+    })
+  );
 });
