@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anoxle-startpage-v2026.12.08.005026';
+const CACHE_NAME = 'anoxle-startpage-v2026.12.12.134527';
 
 const FONT_CACHE = 'anoxle-fonts-v1';
 
